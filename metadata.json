@@ -1,0 +1,6 @@
+{
+  "name": "Gol Tata Bahasa",
+  "description": "Gim pembelajaran sepak bola tata bahasa Indonesia 2 tim dengan animasi bola dinamis, efek suara stadion, papan skor, dan multiplayer real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
